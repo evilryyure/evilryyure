@@ -3,7 +3,7 @@
 <!-- Se quiser subir um banner depois, basta descomentar a linha abaixo -->
 <!-- <img src="./banner.png" width="100%" alt="ryyure" /> -->
 
-### `ryyure` — systems, game modding & minimal interfaces
+### `ryyure` — systems, networking, game modding & minimal interfaces
 
 `rust` · `linux` · `python` · `webassembly`
 
